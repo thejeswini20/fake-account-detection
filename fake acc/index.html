@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Account Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <h1>FakeGuard</h1>
+            </div>
+            <p class="tagline">Advanced AI-powered fake account detection</p>
+        </header>
+
+        <main class="main-content">
+            <div class="detector-card">
+                <div class="card-header">
+                    <h2>Account Analysis</h2>
+                    <p>Enter account details to check authenticity</p>
+                </div>
+
+                <form class="detector-form" id="detectorForm">
+                    <div class="input-group">
+                        <label for="username">Username/Handle</label>
+                        <input type="text" id="username" placeholder="@username or profile URL" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="platform">Platform</label>
+                        <select id="platform" required>
+                            <option value="">Select Platform</option>
+                            <option value="twitter">Twitter/X</option>
+                            <option value="instagram">Instagram</option>
+                            <option value="facebook">Facebook</option>
+                            <option value="linkedin">LinkedIn</option>
+                            <option value="tiktok">TikTok</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="followers">Follower Count (optional)</label>
+                        <input type="number" id="followers" placeholder="Number of followers">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="accountAge">Account Age (optional)</label>
+                        <input type="text" id="accountAge" placeholder="e.g., 2 years, 6 months">
+                    </div>
+
+                    <button type="submit" class="analyze-btn" id="analyzeBtn">
+                        <i class="fas fa-search"></i>
+                        Analyze Account
+                    </button>
+                </form>
+
+                <div class="loading" id="loading" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Analyzing account authenticity...</p>
+                </div>
+
+                <div class="result-container" id="resultContainer" style="display: none;">
+                    <div class="result-header">
+                        <div class="result-icon" id="resultIcon"></div>
+                        <h3 id="resultTitle"></h3>
+                        <div class="confidence-score" id="confidenceScore"></div>
+                    </div>
+
+                    <div class="result-details">
+                        <div class="analysis-factors">
+                            <h4>Analysis Factors</h4>
+                            <div class="factors-grid" id="factorsGrid"></div>
+                        </div>
+
+                        <div class="recommendations" id="recommendations">
+                            <h4>Recommendations</h4>
+                            <ul id="recommendationsList"></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features-section">
+                <h3>Detection Features</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-robot"></i>
+                        <h4>AI Analysis</h4>
+                        <p>Advanced machine learning algorithms analyze account patterns</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h4>Behavior Tracking</h4>
+                        <p>Monitors posting patterns and engagement metrics</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-users"></i>
+                        <h4>Network Analysis</h4>
+                        <p>Examines follower quality and connection patterns</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-clock"></i>
+                        <h4>Real-time Results</h4>
+                        <p>Get instant authenticity scores and detailed reports</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 FakeGuard. Protecting digital authenticity.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
